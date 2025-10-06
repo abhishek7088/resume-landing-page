@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Business Tagline - Resume Services</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <div class="logo-icon">C</div>
+                    <div>
+                        <strong>COMPANY</strong><br>
+                        <small style="font-size: 11px; font-weight: 400;">business tagline</small>
+                    </div>
+                </div>
+                
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Our Services</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#" class="btn-quote">Get A Quote</a></li>
+                </ul>
+
+                <div class="menu-toggle" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+   
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>
+                        Your Resume<br>
+                        <span class="highlight underline">Deserves A Yes</span> Let's<br>
+                        Make It Happen
+                    </h1>
+                    <p>
+                        If Your Resume Isn't Getting Responses, It's Time For An Upgrade. Get An ATS-Optimized Resume Crafted By HR Experts To Help You Land More Interviews. Our Resumes Are Designed To Get Your Foot In The Door And Place Your Name At The Top Of The Shortlist.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#" class="btn-primary">RESUME PAKAGES</a>
+                        <a href="#" class="btn-secondary">CONTACT US</a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <div class="image-frame">
+                        <div class="image-placeholder">
+                         
+                            <img src="images/girl.jpg.jpeg" alt="Professional woman with books and phone">
+                        </div>
+                        
+                     
+                        <div class="rating-badge">
+                            <div class="rating-number">4.9</div>
+                            <div>
+                                <div class="rating-stars">★★★★★</div>
+                                <div class="rating-text">Instructor Rating</div>
+                            </div>
+                        </div>
+
+                        
+                        <div class="resume-badge">
+                            <div class="graduate-icon">🎓</div>
+                            <div>
+                                <div class="resume-count">260+</div>
+                                <div class="resume-text">Online Resume<br>Created</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+    <section class="what-you-get">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What You Get</span>
+                <h2 class="section-title">
+                    You're Not Just <span class="highlight">Another Applicant</span> And Your<br>
+                    Resume Shouldn't Look Like One
+                </h2>
+            </div>
+
+            <div class="features-grid">
+             
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <div class="icon-placeholder"></div>
+                        
+                        <img src="images/img1.jpg.jpeg" alt="Resume Icon">
+                    </div>
+                    <h3 class="feature-title">A Resume Format That<br>Gets You Interviews</h3>
+                    <p class="feature-description">
+                        Get a professionally written, keyword-optimized resume that lands in recruiter inboxes.
+                    </p>
+                </div>
+
+                <!-- Feature Card 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <div class="icon-placeholder"></div>
+                       
+                        <img src="images/img2.jpg.jpeg" alt="Cover Letter Icon">
+                    </div>
+                    <h3 class="feature-title">A Cover Letter Style That<br>Stands Out Strong</h3>
+                    <p class="feature-description">
+                        Stand out with a cover letter that speaks directly to the role and reflects your strengths.
+                    </p>
+                </div>
+
+           
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <div class="icon-placeholder"></div>
+                       
+                        <img src="images/img3.jpg.jpeg" alt="LinkedIn Icon">
+                    </div>
+                    <h3 class="feature-title">A LinkedIn Profile That<br>Works For You</h3>
+                    <p class="feature-description">
+                        Attract the right eyes, start conversations, and show up in recruiter searches.
+                    </p>
+                </div>
+
+              
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <div class="icon-placeholder"></div>
+                      
+                        <img src="images/img4.jpg.jpeg" alt="Interview Icon">
+                    </div>
+                    <h3 class="feature-title">An Interview Strategy That<br>Builds Confidence</h3>
+                    <p class="feature-description">
+                        Interview preparation with real HR professionals so you speak clearly, confidently.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+    <script>
+       
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+            document.body.style.overflow = navLinks.classList.contains('active') ? 'hidden' : '';
+        }
+
+        document.addEventListener('click', function(event) {
+            const nav = document.querySelector('nav');
+            const navLinks = document.getElementById('navLinks');
+            const menuToggle = document.querySelector('.menu-toggle');
+            
+            
+            if (navLinks.classList.contains('active')) {
+                const rect = navLinks.getBoundingClientRect();
+                const closeButtonArea = {
+                    top: rect.top,
+                    right: rect.right - 25,
+                    bottom: rect.top + 65,
+                    left: rect.right - 65
+                };
+                
+              
+                if (event.clientX >= closeButtonArea.left && 
+                    event.clientX <= closeButtonArea.right && 
+                    event.clientY >= closeButtonArea.top && 
+                    event.clientY <= closeButtonArea.bottom) {
+                    navLinks.classList.remove('active');
+                    document.body.style.overflow = '';
+                }
+                
+                else if (!navLinks.contains(event.target) && !menuToggle.contains(event.target)) {
+                    navLinks.classList.remove('active');
+                    document.body.style.overflow = '';
+                }
+            }
+        });
+
+       
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', function() {
+                const navLinks = document.getElementById('navLinks');
+                navLinks.classList.remove('active');
+                document.body.style.overflow = '';
+            });
+        });
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
